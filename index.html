@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio Professionnel | Lorenzo</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="script.js">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <nav>
+    <h2>Lorenzo</h2>
+    <ul>
+      <li><a href="#about">À propos</a></li>
+      <li><a href="#skills">Compétences</a></li>
+      <li><a href="#projects">Projets</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero reveal">
+    <img src="Ma photo.jfif" alt="Photo de Lorenzo">
+    <div>
+      <h1>Je suis <span>Lorenzo</span></h1>
+      <p>Développeur web passionné par la technologie et l’avenir.</p>
+    </div>
+  </header>
+
+  <!-- À PROPOS -->
+  <section id="about" class="section reveal">
+    <h2>À propos</h2>
+    <p>
+      Je développe des sites web modernes en respectant les bonnes pratiques
+      du développement, avec un souci constant de clarté et d’efficacité.
+    </p>
+  </section>
+
+  <!-- COMPÉTENCES -->
+  <section id="skills" class="section light reveal">
+    <h2>Compétences</h2>
+    <div class="cards">
+      <div class="card">HTML5 / Sémantique</div>
+      <div class="card">CSS3 / Responsive</div>
+      <div class="card">JavaScript / DOM</div>
+      <div class="card">UI / UX</div>
+    </div>
+  </section>
+
+  <!-- PROJETS -->
+  <section id="projects" class="section reveal">
+    <h2>Projets</h2>
+    <div class="cards">
+      <div class="card">Portfolio académique</div>
+      <div class="card">Site web interactif</div>
+      <div class="card">Projet technologique</div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section light reveal">
+    <h2>Contact</h2>
+
+    <form id="contactForm">
+      <input type="text" placeholder="Nom" required>
+      <input type="email" placeholder="Email" required>
+      <textarea placeholder="Votre message" required></textarea>
+      <button type="submit">Envoyer</button>
+      <p id="formMessage"></p>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2026 — Lorenzo | Projet web académique</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
